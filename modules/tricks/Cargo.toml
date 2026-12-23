@@ -7,3 +7,4 @@ edition = "2024"
 async-trait.workspace = true
 module.workspace = true
 poise.workspace = true
+db.workspace = true

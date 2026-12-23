@@ -5,8 +5,10 @@ members = ["crates/*", "modules/*"]
 [workspace.dependencies]
 module = { path = "crates/module" }
 module-tricks = { path = "modules/tricks" }
+db = { path = "crates/db" }
 
 poise = "0.7"
 async-trait = "0.1"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 dotenvy = "0.15"
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "postgres", "macros", "migrate"] }
